@@ -1,0 +1,344 @@
+/* 🌈 Global Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #2b004f, #0d001a 70%);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* 💎 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 600;
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-links a:hover {
+  color: #00ff88;
+  transform: scale(1.05);
+}
+
+/* 📄 Page Content */
+.page-content {
+  padding: 40px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🏠 Home Page */
+.home-page {
+  max-width: 650px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.home-page h1 {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+}
+
+.home-page p {
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.home-buttons button {
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  color: #111;
+  border: none;
+  padding: 12px 28px;
+  margin: 10px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.home-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px #00ff88;
+}
+
+/* 💰 Savings Page */
+.savings-app {
+  max-width: 650px;
+  margin: 40px auto;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.07);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(154, 0, 255, 0.15);
+}
+
+.savings-app h2 {
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 25px;
+}
+
+input, select, button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  margin: 6px;
+  font-size: 1rem;
+}
+
+input, select {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  color: #111;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #00ff88;
+}
+
+.goal {
+  background: rgba(255, 255, 255, 0.08);
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.progress-container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  height: 10px;
+  width: 100%;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.4s ease-in-out;
+}
+
+.cancel-btn {
+  background: #ff3366;
+  color: white;
+  margin-top: 8px;
+}
+
+.cancel-btn:hover {
+  box-shadow: 0 0 15px #ff3366;
+}
+
+.transactions-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+/* 🎉 Congrats popup */
+.congrats-popup {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #00ff88;
+  padding: 25px 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #00ff88;
+  animation: popUp 0.6s ease forwards;
+}
+
+@keyframes popUp {
+  from { transform: translate(-50%, -40%) scale(0.8); opacity: 0; }
+  to { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+
+/* 📈 Investment Page */
+.investment-page {
+  max-width: 650px;
+  margin: 40px auto;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.07);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(154, 0, 255, 0.15);
+}
+
+.investment-page h2 {
+  background: linear-gradient(90deg, #9a00ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+.sip-form {
+  margin-top: 20px;
+}
+
+.sip-stats {
+  margin-top: 30px;
+  color: #00ff88;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .savings-app, .investment-page {
+    padding: 20px;
+  }
+}
+
+select {
+  background-color: #2b1a47; /* dark background */
+  color: white;
+  border: 1px solid #6a0dad; /* optional purple accent */
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 16px;
+  outline: none;
+  appearance: none; /* removes default arrow styling */
+}
+
+select option {
+  background-color: #2b1a47;
+  color: white;
+}
+
+select {
+  background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='20' viewBox='0 0 24 24' width='20' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  padding-right: 30px;
+}
+
+/* 🌟 Feature Section (Triangle Layout) */
+.features-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: auto auto;
+  gap: 2rem;
+  justify-items: center;
+  align-items: start;
+  margin-top: 4rem;
+  padding: 0 1rem;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 1.5rem;
+  width: 280px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.features-section .feature-card:nth-child(3) {
+  grid-column: 1 / span 2;
+  justify-self: center;
+  width: 60%;
+}
+
+.feature-card h3 {
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+  color: #00c3ff;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0, 195, 255, 0.3);
+}
+
+@media (max-width: 700px) {
+  .features-section {
+    grid-template-columns: 1fr;
+  }
+
+  .features-section .feature-card:nth-child(3) {
+    width: 100%;
+    grid-column: auto;
+  }
+}
+
+/* 📊 SIP Graph */
+.sip-graph {
+  margin-top: 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 25px rgba(0, 255, 200, 0.1);
+  backdrop-filter: blur(10px);
+}

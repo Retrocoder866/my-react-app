@@ -1,0 +1,51 @@
+/* App.css */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0f172a; /* nice dark navy background */
+  color: #f8fafc;
+}
+
+header {
+  background-color: #1e293b;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #334155;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  color: #38bdf8;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f1f5f9;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+footer {
+  background-color: #1e293b;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #334155;
+  color: #cbd5e1;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
